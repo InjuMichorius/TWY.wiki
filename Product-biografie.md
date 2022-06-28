@@ -40,10 +40,10 @@ import 'firebase/auth'
 import { useAuthState } from 'react-firebase-hooks/auth'
 import { useCollectionData } from 'react-firebase-hooks/firestore'
 ```
-Hello world
+Hier importeer ik een database package genaamd "firebase", zodat ik data kan opslaan voor de bot.
 ```Javascript
 firebase.initializeApp({
-  apiKey: "AIzaSyCzeOLZ9GzCMKeSO308id-0cOtVGbotPXo",
+  apiKey: "***************************************",
   authDomain: "thunderboom-8fc89.firebaseapp.com",
   projectId: "thunderboom-8fc89",
   storageBucket: "thunderboom-8fc89.appspot.com",
@@ -51,7 +51,9 @@ firebase.initializeApp({
   appId: "1:187771704802:web:1983cf0475ec815f2855bb",
   measurementId: "G-1VGBBT2WEJ"
 })
-
+```
+Firebase connect met de juiste database door middel van een unieke API key. Deze functie kun je aanroepen met "initialize app".
+```Javascript
 const auth = firebase.auth()
 const firestore = firebase.firestore()
 
@@ -70,23 +72,9 @@ function App() {
     </div>
   );
 }
-
-function SignIn() {
-  const signInWithGoogle = () => {
-    const provider = new firebase.auth.GoogleAuthProvider()
-    auth.signInWithPopup(provider)
-  }
-  return (
-    <button onClick={signInWithGoogle}>Sign in with Google</button>
-  )
-}
-
-function SignOut() {
-  return auth.currentUser && (
-    <button onClick={() => auth.signOut()}>Sign Out</button>
-  )
-}
-
+```
+Met deze functie geef ik de gebruiker toegang om verbinding te maken met de database. Ik maak een variabele user aan om gesprekken een uniek ID te geven. Zo kan ik in de database gesprekken uit elkaar houden.
+```Javascript
 function ChatRoom() {
   const messagesRef = firestore.collection('messages')
   const query = messagesRef.orderBy('createdAt').limit(25)
