@@ -39,7 +39,9 @@ import 'firebase/auth'
 
 import { useAuthState } from 'react-firebase-hooks/auth'
 import { useCollectionData } from 'react-firebase-hooks/firestore'
-
+```
+Hello world
+```Javascript
 firebase.initializeApp({
   apiKey: "AIzaSyCzeOLZ9GzCMKeSO308id-0cOtVGbotPXo",
   authDomain: "thunderboom-8fc89.firebaseapp.com",
