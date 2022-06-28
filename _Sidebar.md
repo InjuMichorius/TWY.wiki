@@ -18,7 +18,7 @@
 
 # Individuele PB
 
-:rainbow: [Product Biografie Inju](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Inju) 
+:rainbow: [Product Biografie Inju](https://github.com/InjuMichorius/TWY/wiki/Product-biografie) 
 
 :pizza: [Product Biografie Merlijn](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Merlijn) 
 
