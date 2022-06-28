@@ -73,7 +73,7 @@ function App() {
   );
 }
 ```
-Met deze functie geef ik de gebruiker toegang om verbinding te maken met de database. Ik maak een variabele user aan om gesprekken een uniek ID te geven. Zo kan ik in de database gesprekken uit elkaar houden.
+Met deze functie geef ik de gebruiker toegang om verbinding te maken met de database. Ik maak een variabele user aan om gesprekken een uniek ID te geven. Zo kan ik in de database gesprekken uit elkaar houden. Wanneer de gebruiker verbonden is weergeeft de applicatie een chatroom op het scherm.
 ```Javascript
 function ChatRoom() {
   const messagesRef = firestore.collection('messages')
@@ -82,7 +82,9 @@ function ChatRoom() {
   const [messages] = userCollectionData(query, { idField: 'id' })
 
   const [formValue, setFormValue] = useState('')
-
+```
+Wanneer de gebruiker een bericht verstuurd in de chatroom start er een functie die het bericht opslaat in de database. Het bericht wordt opgeslagen in messagesRef, die verbinding maakt met de database collectie: "messages". Vervolgens wordt er een tijd en een id meegestuurd per bericht. Als laatste wordt de tekstarea leeggemaakt, zodat de gebruiker een nieuw bericht kan verzenden.
+```Javascript
   const sendMessage = async(e) => {
     e.preventDefault()
 
@@ -96,6 +98,9 @@ function ChatRoom() {
     })
     setFormValue('')
   }
+```
+Wanneer de gebruiker een bericht verstuurd wordt de functie "sendmessage" aangeroepen. We gebruiken preventDefault() om de vanilla Javascript functie te overschrijven met onze eigen functie. We maken twee variabelen: uid en photoURL, zodat we die later kunnen meesturen met het bericht.
+```Javascript
 
   return (
     <>
@@ -110,22 +115,9 @@ function ChatRoom() {
     </>
   )
 }
-
-function ChatMessage(props) {
-  const { text, uid, photoURL } = props.message
-
-  const messageClass = uid === auth.currentUser.uid ? 'sent' : 'received'
-
-  return (
-    <div className={`message ${messageClass}`}>
-      <img src={photoURL} />
-      <p>{text}</p>
-    </div>
-  )
-}
-
-export default App;
 ```
+Wanneer we alle benodigde attributen hebben kunnen we deze laten zien aan de gebruiker. Het bericht weergeeft zich nu in de chatroom en wordt geupdate aan de hand van het id van nieuwe berichten.
+
 Helaas leek React minder op vanilla Javascript dan ik dacht. We hadden te weinig tijd om zo'n grote nieuwe techniek te leren, dus besloot ik dit project te laten voor wat het is. Hij staat nu op [deze branch](https://github.com/HappyPantss/TWY/tree/chatbot) in het project.
 
 ## Workshop Yuri
