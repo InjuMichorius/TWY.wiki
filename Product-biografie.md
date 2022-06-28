@@ -134,27 +134,16 @@ Terwijl Merlijn en Sergio bezig waren met FlowAI ben ik begonnen aan een sound-v
 const container = document.getElementById('container')
 const canvas = document.getElementById('canvas')
 const file = document.getElementById('fileUpload')
-
-canvas.width = window.innerWidth
-canvas.height = window.innerHeight
 const ctx = canvas.getContext('2d')
-
 let audioSrc
 let analyser
+```
+Eerst maak ik een aantal variabelen aan die we later nodig gaan hebben.
+```Javascript
+canvas.width = window.innerWidth
+canvas.height = window.innerHeight
 
 
-
-const barAmountInput = document.getElementById('barAmountInput')
-
-let barAmount = barAmountInput.value
-
-barAmountInput.addEventListener('keyup', function() {
-    let barAmount = barAmountInput.value
-    if (!/[0-9]{1,4}/.test(barAmountInput.value)) {
-        console.log(barAmount)
-    }
-    
-})
 
 container.addEventListener('click', function () {
     const audio = document.getElementById('audio')
