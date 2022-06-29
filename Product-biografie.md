@@ -587,7 +587,9 @@ C3, D#3, G3, G#3,  D#3, G#3, A#3, [G3, G#3, G3, G#3, G3]
 
 [C4, B#3, A3, F3], G3 [G3, D4] C4, B#3, A3, [A3, A3], C4, [B#3, A3], G3, [B#4, A4, B#4, A4, B#4]
 
-styling en bug fixes
-Zorgen dat spraakcommandos makkelijk aan te passen zijn
-poster
-documentatie
+Daarna hebben ik de afbeeldingen van TWY gebruikt als inspiratie.<br><br>
+![TWY 1](https://i.imgur.com/j7vLxgH.png)<br><br>
+![TWY 2](https://i.imgur.com/yNKnNQ4.png)
+<br><br>
+![Cyberpunk 1](https://i.imgur.com/zuCYhP2.png)<br><br>
+![Cyberpunk 1](https://i.imgur.com/7rwWWJc.jpg)
