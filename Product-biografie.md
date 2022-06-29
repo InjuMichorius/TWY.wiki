@@ -6,7 +6,7 @@
 4. [Week 4](https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-4)
 5. [Week 5](https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-5)
 <ol>
-  <li>[Week 1](https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-1)</li>
+  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-1">Week 1</a></li>
   <li>[Week 2](https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-2)</li>
   <li>[Week 3](https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-3)
     <ol>
