@@ -1,11 +1,22 @@
 # Inhoudsopgave
 
-1. [Week 1](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Inju#week-1)
-2. [Week 2](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Inju#week-2)
-3. [Week 3](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Inju#week-3)
-4. [Week 4](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Inju#week-4)
-5. [Week 5](https://github.com/HappyPantss/TWY/wiki/Product-biografie-Inju#week-5)
-
+1. [Week 1](https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-1)
+2. [Week 2](https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-2)
+3. [Week 3](https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-3)
+4. [Week 4](https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-4)
+5. [Week 5](https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-5)
+<ol>
+  <li>[Week 1](https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-1)</li>
+  <li>[Week 2](https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-2)</li>
+  <li>[Week 3](https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-3)
+    <ol>
+      <li>Indented item</li>
+      <li>Indented item</li>
+    </ol>
+  </li>
+  <li>[Week 4](https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-4)</li>
+  <li>[Week 5](https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-5)</li>
+</ol>
 # Week 1
 
 ## Introductie
