@@ -1,21 +1,41 @@
 # Inhoudsopgave
-
-1. [Week 1](https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-1)
-2. [Week 2](https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-2)
-3. [Week 3](https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-3)
-4. [Week 4](https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-4)
-5. [Week 5](https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-5)
 <ol>
-  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-1">Week 1</a></li>
-  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-2">Week 2</a></li>
-  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-3">Week 3</a>
+  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-1">Week 1</a>
     <ol>
-      <li>Indented item</li>
-      <li>Indented item</li>
+      <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#introductie">Introductie</a></li>
+      <li><a href=""></a></li>
+      <li><a href=""></a></li>
     </ol>
   </li>
-  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-4">Week 4</a></li>
-  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-5">Week 5</a></li>
+  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-2">Week 2</a>
+    <ol>
+      <li><a href=""></a></li>
+      <li><a href=""></a></li>
+      <li><a href=""></a></li>
+      <li><a href=""></a></li>
+    </ol>
+  </li>
+  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-3">Week 3</a>
+    <ol>
+      <li><a href=""></a></li>
+      <li><a href=""></a></li>
+      <li><a href=""></a></li>
+      <li><a href=""></a></li>
+    </ol>
+  </li>
+  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-4">Week 4</a>
+    <ol>
+      <li><a href=""></a></li>
+      <li><a href=""></a></li>
+      <li><a href=""></a></li>
+      <li><a href=""></a></li>
+    </ol>
+  </li>
+  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-5">Week 5</a>
+    <ol>
+      <li><a href=""></a></li>
+    </ol>
+  </li>
 </ol>
 
 # Week 1
