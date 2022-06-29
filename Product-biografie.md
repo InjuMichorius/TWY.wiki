@@ -129,7 +129,7 @@ Een grote vraag die wij tijdens dit gesprek hadden was de technologie. Is het ve
 Terwijl Merlijn en Sergio bezig waren met FlowAI ben ik begonnen aan een sound-visualisation project. Hiervoor heb ik [deze video](https://www.youtube.com/watch?v=VXWvfrmpapI) gekeken. De video legt uit hoe je met Javascript en het Canvas element geluid kunt visualiseren. Dankzij deze video weten we nu ook hoe je geluid om kunt zetten in leesbare tekens (base64). Dit komt later goed van pas in ons eindproduct.
 
 [Link naar branch](https://github.com/HappyPantss/TWY/tree/audio-visualization)
-
+In de code hieronder definieer ik een aantal variabelen die we later nodig hebben.
 ```Javascript
 const container = document.getElementById('container')
 const canvas = document.getElementById('canvas')
@@ -138,56 +138,33 @@ const ctx = canvas.getContext('2d')
 let audioSrc
 let analyser
 ```
-Eerst maak ik een aantal variabelen aan die we later nodig gaan hebben.
+Wanneer de gebruiker een bestand upload moet het bestand worden omgezet in text, zodat we hierop een visualisatie kunnen baseren.
 ```Javascript
-container.addEventListener('click', function () {
-    const audio = document.getElementById('audio')
-    audio.src = 'data:audio/x-wav;base64,SUQzBAAAAAATOVRJVDIAAAAlAAADYm91bmNlIChib2luaykgc291bmQgZWZmZWN0IGZyZWUgSEQAVFNTRQAAAA8AAANMYXZmNTguMjkuMTAwAEFQSUMAABJdAAADaW1hZ2UvanBlZwA'
-    const audioCtx = new AudioContext()
-
-    audio.play()
-    audioSrc = audioCtx.createMediaElementSource(audio)
-    analyser = audioCtx.createAnalyser()
-    audioSrc.connect(analyser)
-    analyser.connect(audioCtx.destination)
-    analyser.fftSize = 512 //Amount of audio bars
-    const bufferLength = analyser.frequencyBinCount
-    const dataArray = new Uint8Array(bufferLength)
-
-    const barWidth = (canvas.width/2) / bufferLength
-    let barHeight
-    let x
-
-    function animate() {
-        x = 0
-        ctx.clearRect(0, 0, canvas.width, canvas.height)
-        analyser.getByteFrequencyData(dataArray)
-        drawVisualizer(bufferLength, x, barWidth, barHeight, dataArray)
-
-        requestAnimationFrame(animate)
-    }
-    animate()
-})
-
 file.addEventListener('change', function () {
     const files = this.files
     const audio = document.getElementById('audio')
     audio.src = URL.createObjectURL(files[0]) //Audio to text
     audio.load()
     audio.play()
-
+```
+Vervolgens definieer ik nog een aantal variabelen die we nodig hebben om een visualisatie te maken. createAnalyser() is een handige vanilla Javascript functie die we kunnen gebruiken om data te halen uit de gegenereerde tekst.
+```Javascript
     audioSrc = audioCtx.createMediaElementSource(audio)
     analyser = audioCtx.createAnalyser()
     audioSrc.connect(analyser)
     analyser.connect(audioCtx.destination)
-    analyser.fftSize = 512
+    analyser.fftSize = 512 //Aantal balkjes
     const bufferLength = analyser.frequencyBinCount
     const dataArray = new Uint8Array(bufferLength)
-
+```
+De bar width kunnen we bepalen aan de hand van de breedte van het canvas. Dit delen we door twee, zodat de balken nooit buiten het canvas kunnen komen.
+```Javascript
     const barWidth = (canvas.width/2) / bufferLength
     let barHeight
     let x
-
+```
+Het laatste dat we moeten doen voor deze functie is het animeren van de output. We kiezen een balk en en bepalen de afmetingen aan de hand van het canvas.
+```Javascript
     function animate() {
         x = 0
         ctx.clearRect(0, 0, canvas.width, canvas.height)
@@ -198,7 +175,9 @@ file.addEventListener('change', function () {
     }
     animate()
 })
-
+```
+Voor het weergeven van de visualisatie maken we een aparte functie. We geven deze functie een aantal parameters mee, zodat we die kunnen gebruiken in het uitrekenen van de gewenste visualisatie.
+```Javascript
 function drawVisualizer(bufferLength, x, barWidth, barHeight, dataArray) {
     for (let i = 0; i < bufferLength; i++) {
         barHeight = dataArray[i] * 1.5
