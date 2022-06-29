@@ -1,6 +1,6 @@
 # Inhoudsopgave
 <ol>
-  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-1">**Week 1**</a>
+  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-1"><strong>Week 1</strong></a>
     <ol>
       <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#introductie">Introductie</a></li>
       <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#kennismaking-gesprek-1">Kennismaking (gesprek 1)
