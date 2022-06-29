@@ -9,7 +9,7 @@
 </a></li>
     </ol>
   </li>
-  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-2">**Week 2**</a>
+  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-2"><strong>Week 2</strong></a>
     <ol>
       <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#onderzoek">Onderzoek</a></li>
       <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#workshop-yuri">Workshop Yuri</a></li>
@@ -17,12 +17,12 @@
       <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#eerste-stappen-gesprek-2">Eerste stappen (gesprek 2)</a></li>
     </ol>
   </li>
-  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-3">Week 3</a>
+  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-3"><strong>Week 3</strong></a>
     <ol>
-      <li><a href=""></a></li>
-      <li><a href=""></a></li>
-      <li><a href=""></a></li>
-      <li><a href=""></a></li>
+      <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#flowai">FlowAI</a></li>
+      <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#vanilla-javascript-chatbot">Vanilla Javascript Chatbot</a></li>
+      <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#muziek-maken-met-beadz">Muziek maken met Beadz</a></li>
+      <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#experimenteren-gesprek-3">Experimenteren (Gesprek 3)</a></li>
     </ol>
   </li>
   <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-4">Week 4</a>
