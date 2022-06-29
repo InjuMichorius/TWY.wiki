@@ -212,6 +212,8 @@ Vorige week merkten we het al; FlowAI mist een aantal functionaliteiten die we n
 
 ## Vanilla Javascript Chatbot
 Terwijl Sergio en Merlijn Blip onderzochten heb ik een chatbot gemaakt met behulp van Javascript. We hadden besloten om HTML, CSS en Javascript te gebruiken met mogelijk een framework. Ik ben met vanilla Javascript aan de slag gegaan, om te kijken hoe ver je kunt komen. Dit bleek behoorlijk ver te zijn.
+
+Hier defineer ik alle variabelen die ik vaker nodig heb.
 ```Javascript
 //Global variables
 const speechButton = document.getElementById('talk')
@@ -221,29 +223,25 @@ let newListItem = document.createElement('li')
 let text
 let currentBeat
 let currentVocal
-
+```
+Javascript heeft een handige ingebouwde functie: SpeechRecognition. Hiermee kun je met Javascript geluidsinput van de gebruiker opvangen.
+```Javascript
 //Code for voice recognition
 window.SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition
 const recognition = new window.SpeechRecognition()
 recognition.interimResults = true
-
-
-
-
-
-// var playBtn = document.querySelector('#play');
-// playBtn.addEventListener('click', function() {
-//     console.log("TEST");
-
-// });
-
+```
+Wanneer de gebruiker spreekt wordt er een functie aangeroepen die het resultaat omschrijft in tekst.
+```Javascript
 //Catch user's voice, turn it into a string and display on chat
 recognition.addEventListener('result', (e) => {
     text = Array.from(e.results)
         .map(result => result[0])
         .map(result => result.transcript)
         .join('')
-
+```
+Voor de zin wordt een nieuwe tekst weergeven in de vorm van een list-item.
+```Javascript
     newListItem.innerText = text
     ul.appendChild(newListItem)
 
@@ -251,6 +249,9 @@ recognition.addEventListener('result', (e) => {
         newListItem = document.createElement('li')
     }
 })
+```
+Wanneer de gebruiker uitgesproken is controleert de bot welke command er is gebruikt. Dit moet allemaal handmatig ingevuld worden, dus er zit veel maatwerk aan deze structuur.
+```Javascript
 
 //This function will look if the user used a voice command, after he/she finished talking
 recognition.addEventListener('end', (e) => {
@@ -317,12 +318,16 @@ recognition.addEventListener('end', (e) => {
     }
 
 })
-
+```
+Deze functie roept de spraakherkenning aan wanneer de gebruiker op een knop klikt.
+```Javascript
 //Start voice recognition when user clicks button
 speechButton.addEventListener('click', function() {
     recognition.start()
 })
-
+```
+Wanneer de bot de gebruiker niet begrijpt wordt er een tekst gegenereerd: "I have no idea what you're talking about".
+```Javascript
 //Response when bot doesn't understand user-input
 function unrecognized() {
     let newListItem = document.createElement('li')
