@@ -424,12 +424,16 @@ Tijdens dit gesprek wilden we onze eerste versie van het prototype laten zien. H
 
 ## Interactieve achtergrond
 Om de interface op te leuken wilden we een interactieve achtergrond toevoegen. Ik heb daarvoor [deze tutorial](https://www.youtube.com/watch?v=-Dy6dG7gZWE) gevolgd, en ben vervolgens op de code hieronder gekomen. Ik heb een paar dingen aangepast om het effect bruikbaar te maken voor onze case. De tutorial gebruikt een aantal onnodige imports, elementen en functies. Bovendien heb ik de code opgeschoond zodat deze beter leesbaar werd voor ons groepje. Het was de bedoeling om deze achtergrond in week 5 toe te voegen, maar helaas is dit in verband met Corona niet gelukt.
+
+We maken eerst weer variabelen aan die we vaker nodig gaan hebben.
 ```Javascript
 const canvas = document.getElementById('canvas1')
 const ctx = canvas.getContext('2d')
 canvas.width = window.innerWidth
 canvas.height = window.innerHeight
-
+```
+We maken een array genaamd muis, met een x en een y waarde. De functie start wanneer de gebruiker beweegt met zijn of haar muis. De functie neemt de coordinaten over en kan zo achterhalen wat de locatie van de muis is.
+```Javascript
 const mouse = {
     x: undefined,
     y: undefined
@@ -439,7 +443,9 @@ window.addEventListener('mousemove', function(e) {
     mouse.x = e.clientX
     mouse.y = e.clientY
 })
-
+```
+Vervolgens maken we een class "Button" aan. We gebruiken de constructor functie om de knoppen te maken. Hier geven we een aantal parameters aan mee, zoals x, y, width, heigt en baseX.
+```Javascript
 class Button {
     constructor(x, y, width, height, baseX) {
         this.x = x
@@ -448,6 +454,9 @@ class Button {
         this.height = height
         this.baseX = x
     }
+```
+De functie hieronder update de button wanneer de muis er overheen hovert.
+```Javascript
     update() {
         let directionX = 2.2
         if ((mouse.x < this.x + this.width && mouse.x > this.x && mouse.y < this.y + this.height && mouse.y > this.y) && (this.x > this.baseX - 50)) {
@@ -466,29 +475,15 @@ class Button {
     }
 }
 
-const buttons = []
-
-function createButtons() {
-    for (let i = 0; i< 5; i++) {
-        let topMargin = 158
-        let buttonMargin = 5
-        let x = 150
-        let y = topMargin + ((50 + buttonMargin) * i)
-        let height = 50
-        let width = 200
-        buttons.push(new Button(x, y, width, height))
-    }
-}
-
-createButtons()
-console.log(buttons)
 function drawButtons() {
     for (let i = 0; i < buttons.length; i++) {
         buttons[i].update()
         buttons[i].draw()
     }
 }
-
+```
+Ook maken we een class "Particle ". We gebruiken opnieuw de constructor functie, maar deze keer om de waterdruppels te maken. Hier geven we wederom een aantal parameters aan mee.
+```Javascript
 //Waterdrops
 class Particle {
     constructor(x, y, size, weight) {
@@ -498,6 +493,9 @@ class Particle {
         this.weight = weight
         this.flowingRight = false
     }
+```
+De waterdruppels reageren ook op de muis en zullen proberen deze te mijden, met dank aan wat wiskunde :)
+```Javascript
     update() {
         //collision detection particle and mouse
         if (this.x > mouse.x -50 && this.x < mouse.x +50 && this.y > mouse.y - 5 && this.y < mouse.y + 5) {
@@ -505,6 +503,9 @@ class Particle {
             this.y += this.weight
             this.flowingRight = true
         }
+```
+De waterdruppels reageren met de knoppen op dezelfde manier.
+```Javascript
 
         //collision detection particle and button
         for (let i = 0; i < buttons.length; i++) {
@@ -534,6 +535,9 @@ class Particle {
         ctx.fill()
     }
 }
+```
+De volgende functie bepaalt hoeveel waterdruppels er worden gegenereerd, hoe groot ze zijn en hoe snel ze vallen.
+```Javascript
 const particleArray = []
 const numberOfParticles = 80
 function createParticles() {
@@ -547,7 +551,9 @@ function createParticles() {
 }
 createParticles()
 
-
+```
+Als laatst moeten we het canvas animeren zodat deze onze code presenteerd.
+```Javascript
 //Animate canvas
 function animate() {
     ctx.clearRect(0, 0, canvas.width, canvas.height)
