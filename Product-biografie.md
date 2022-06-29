@@ -3,8 +3,10 @@
   <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-1">Week 1</a>
     <ol>
       <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#introductie">Introductie</a></li>
-      <li><a href=""></a></li>
-      <li><a href=""></a></li>
+      <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#kennismaking-gesprek-1">Kennismaking (gesprek 1)
+</a></li>
+      <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#instagram-chatbot">Instagram ChatBot
+</a></li>
     </ol>
   </li>
   <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-2">Week 2</a>
