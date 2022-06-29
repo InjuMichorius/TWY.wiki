@@ -25,17 +25,17 @@
       <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#experimenteren-gesprek-3">Experimenteren (Gesprek 3)</a></li>
     </ol>
   </li>
-  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-4">Week 4</a>
+  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-4"><strong>Week 4</strong></a>
     <ol>
-      <li><a href=""></a></li>
-      <li><a href=""></a></li>
-      <li><a href=""></a></li>
-      <li><a href=""></a></li>
+      <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#code-samenvoegen">Code samenvoegen</a></li>
+      <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#melodi%C3%ABn-maken">Melodiën maken</a></li>
+      <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#prototype-v1-gesprek-4">Prototype v1 (gesprek 4)</a></li>
+      <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#interactieve-achtergrond">Interactieve achtergrond</a></li>
     </ol>
   </li>
-  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-5">Week 5</a>
+  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-5"><strong>Week 5</strong></a>
     <ol>
-      <li><a href=""></a></li>
+      <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#quarantaine">Quarantaine</a></li>
     </ol>
   </li>
 </ol>
