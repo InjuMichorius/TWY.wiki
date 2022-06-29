@@ -63,6 +63,9 @@ We zijn op onderzoek gegaan naar de mogelijkheden in chatbots, welke technologie
 - [Python](https://www.youtube.com/watch?v=1lwddP0KUEg)
 - [NodeJs](https://www.youtube.com/watch?v=0NXqwT3Y09E&t=173s)
 
+## Dialogflow
+Dialogflow is een service van Google om een chatbot te maken die een bepaald doel van een klant kan vervullen. Dit doe je door vooraf aan te geven welke parameters of data van de gebruiker nodig zijn om het doel te vervullen. Die data kunnen weer worden opgeslagen in een database. De vragen om die parameters te krijgen kun je zelf opstellen. Dat is wel handig maar omdat het eigenlijk niet een chatbot service is die bedoelt is om gesprekken met te voeren is het voor onze doeleinde toch niet heel handig om te gebruiken denk ik.
+
 In mijn leerdoelen heb ik aangegeven dat ik een nieuwe technologie wil leren. Ik had veel gehoord over React, dus ik besloot daarmee aan de slag te gaan. Aan de hand van de tutorials ben ik begonnen met een chatbot in React. Het lukte aardig en ik ben ook best ver gekomen:
 ```Javascript
 import './App.css';
