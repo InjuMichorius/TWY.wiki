@@ -7,15 +7,15 @@
 5. [Week 5](https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-5)
 <ol>
   <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-1">Week 1</a></li>
-  <li>[Week 2](https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-2)</li>
-  <li>[Week 3](https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-3)
+  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-2">Week 2</a></li>
+  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-3">Week 3</a>
     <ol>
       <li>Indented item</li>
       <li>Indented item</li>
     </ol>
   </li>
-  <li>[Week 4](https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-4)</li>
-  <li>[Week 5](https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-5)</li>
+  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-4">Week 4</a></li>
+  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-5">Week 5</a></li>
 </ol>
 
 # Week 1
