@@ -239,6 +239,7 @@ function drawVisualizer(bufferLength, x, barWidth, barHeight, dataArray) {
     }
 }
 ```
+[Klik hier voor het werkende product](https://injumichorius.github.io/Audio-Visualization/)
 ![Yay](https://github.com/InjuMichorius/TWY/blob/master/docs/img/Knipsel.JPG)
 ## Eerste stappen (gesprek 2)
 Tijdens de voorbereiding van dit gesprek hadden we een aantal technische vragen voor Max, maar helaas kon Max er dit gesprek ook niet bij zijn. In plaats daarvan hebben we onze progressie laten zien: een prototype in FlowAI, schermen uit Figma en een visualisatie van geluid met HTML, CSS en Javascript. Joost was erg enthousiast over onze vooruitgang en vond vooral het visuele heel interessant. Joost vind het belangrijk dat de gebruiker ook plezier heeft met TWY. Hij vond het idee van muziek maken met TWY geweldig en wilde dat wij hiermee verder gingen.
