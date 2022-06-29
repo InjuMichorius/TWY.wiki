@@ -1,6 +1,6 @@
 # Inhoudsopgave
 <ol>
-  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-1">Week 1</a>
+  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-1">**Week 1**</a>
     <ol>
       <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#introductie">Introductie</a></li>
       <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#kennismaking-gesprek-1">Kennismaking (gesprek 1)
@@ -9,12 +9,12 @@
 </a></li>
     </ol>
   </li>
-  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-2">Week 2</a>
+  <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-2">**Week 2**</a>
     <ol>
-      <li><a href=""></a></li>
-      <li><a href=""></a></li>
-      <li><a href=""></a></li>
-      <li><a href=""></a></li>
+      <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#onderzoek">Onderzoek</a></li>
+      <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#workshop-yuri">Workshop Yuri</a></li>
+      <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#sound-visualisation">Sound visualisation</a></li>
+      <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#eerste-stappen-gesprek-2">Eerste stappen (gesprek 2)</a></li>
     </ol>
   </li>
   <li><a href="https://github.com/InjuMichorius/TWY/wiki/Product-biografie#week-3">Week 3</a>
